@@ -1,0 +1,126 @@
+/* 🌸 ESTILO GENERAL */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #ffe6f0, #fff7fb);
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+/* 💖 ENCABEZADO */
+header {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+h1 {
+  font-size: 42px;
+  color: #e75480;
+}
+
+h2 {
+  font-size: 28px;
+  color: #ff5fa2;
+}
+
+h3 {
+  color: #e75480;
+  margin-bottom: 15px;
+}
+
+/* ✨ SECCIONES */
+section {
+  background: white;
+  padding: 30px;
+  margin: 40px auto;
+  max-width: 750px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* 💌 TEXTO */
+p {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* 📸 IMÁGENES */
+figure {
+  margin: 30px 0;
+}
+
+img {
+  width: 260px;
+  border-radius: 25px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+figcaption {
+  margin-top: 12px;
+  font-style: italic;
+  color: #777;
+}
+
+/* 🎬 VIDEO */
+video {
+  margin-top: 20px;
+  width: 320px;
+  border-radius: 25px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* 🎁 BOTÓN SORPRESA */
+#btnSorpresa {
+  background: linear-gradient(135deg, #ff5fa2, #e75480);
+  color: white;
+  border: none;
+  padding: 16px 30px;
+  font-size: 18px;
+  border-radius: 40px;
+  cursor: pointer;
+  margin: 40px 0;
+  box-shadow: 0 10px 25px rgba(231, 84, 128, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#btnSorpresa:hover {
+  transform: scale(1.1);
+  box-shadow: 0 15px 35px rgba(231, 84, 128, 0.7);
+}
+
+/* ✨ LISTA */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+/* 🌷 FOOTER */
+footer {
+  margin-top: 50px;
+  font-size: 14px;
+  color: #777;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  img, video {
+    width: 90%;
+  }
+}
